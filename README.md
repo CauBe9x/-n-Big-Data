@@ -80,6 +80,8 @@ flowchart LR
 
 Tài liệu: [ARCHITECTURE.md](ARCHITECTURE.md), [DATA_DICTIONARY.md](DATA_DICTIONARY.md), [API_DOCUMENTATION.md](API_DOCUMENTATION.md), [DEMO_GUIDE.md](DEMO_GUIDE.md), [PRESENTATION_NOTES.md](PRESENTATION_NOTES.md).
 
+Báo cáo đồ án: [bao-cao/BaoCao_DoAn_BigData_VietJobs.docx](bao-cao/BaoCao_DoAn_BigData_VietJobs.docx) (bản PDF: [bao-cao/BaoCao_DoAn_BigData_VietJobs.pdf](bao-cao/BaoCao_DoAn_BigData_VietJobs.pdf)).
+
 ## Các trang
 
 | Trang | Đường dẫn | Chức năng |
